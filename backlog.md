@@ -1,1 +1,6 @@
-<button type="button">Click Me!</button>
+- [x] **Project Launch**
+    - [x] Finalize code
+    - [ ] Update documentation
+- [ ] **Marketing**
+    - [ ] Social media post
+    - [ ] Email newsletter
