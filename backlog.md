@@ -1,6 +1,7 @@
 - [x] **Project Launch**
     - [x] Finalize code
     - [ ] Update documentation
+    - [ ] Deploy
 - [ ] **Marketing**
     - [ ] Social media post
     - [ ] Email newsletter
