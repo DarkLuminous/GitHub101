@@ -6,4 +6,4 @@
     - [ ] Social media post
     - [ ] Email newsletter
 - [ ] **Total Score**
--    ⚪⚪⚪⭐⭐
+-    ⚪⚪⭐⭐⭐
